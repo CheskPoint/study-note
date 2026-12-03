@@ -9,7 +9,7 @@ int main()
     vector<long long> a(n);
     for(int i=0;i<n;i++)
         cin>>a[i];
-    sort(a.begin(),a.end(),greater<int>());//从小到大排序
+    sort(a.begin(),a.end(),greater<int>());//从大到小排序
     //去重
     vector<long long> b;
     for(int i=0;i<n;i++)

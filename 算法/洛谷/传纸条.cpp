@@ -23,7 +23,7 @@ int main()
     {
         for(int i=0;i<=m;i++)
         {
-            for(int j=0;j<=m;j++)
+            for(int j=0;j<=n;j++)
             {
                 dp[k][i][j]=-1;
             }
@@ -37,7 +37,7 @@ int main()
     {
         for(int i=1;i<=m;i++)
         {
-            for(int j=1;j<=m;j++)
+            for(int j=1;j<=n;j++)
             {
                 int x=k-i;
                 int y=k-j;
@@ -66,7 +66,7 @@ int main()
         }
     }
 
-    cout<<dp[m+n][m][m];
+    cout<<dp[m+n][m][n];
 
     return 0;
 }
